@@ -1,0 +1,13 @@
+{
+  "name": "mario_kart_node_js",
+  "version": "1.0.0",
+  "description": "Projeto que simula o game Mario Kart",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "Cleuber Felix",
+  "license": "ISC",
+  "type": "commonjs"
+}
